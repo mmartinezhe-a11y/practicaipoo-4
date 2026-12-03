@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fragment de CSS · Apple at Noon</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <nav class="navegacio" aria-label="Navegació de la presentació">
+    <span class="marca">Apple at Noon · 9 / 11</span>
+    <div class="botons">
+      <a href="08-figma-a-css.html">← Anterior</a>
+      <a href="10-dificultades.html">Següent →</a>
+    </div>
+  </nav>
+  <main class="card ">
+    <h1>Fragment de CSS</h1>
+    <div class="contingut">
+      <div class="text">
+        <ul class="punts">
+          <li><strong>Element:</strong> botó «Subscriu-te →» de la capçalera</li>
+          <li><strong>Selector:</strong> classe <code>.boto-primari</code></li>
+          <li><strong>S’aplica a:</strong> <code>&lt;a class="boto-primari"&gt;</code></li>
+          <li><strong>Hover:</strong> el blau s’enfosqueix</li>
+          <li><strong>Reutilitzable</strong> en tots els botons primaris</li>
+        </ul>
+        <p class="secundari">Resultat (passa-hi el ratolí per sobre):</p>
+        <p class="demo"><a class="boto-primari" href="09-css-fragmento.html">Subscriu-te →</a></p>
+      </div>
+      <figure class="visual">
+        <pre>.boto-primari {
+  background-color: #1478ef;
+  color: #ffffff;
+  font-family: Inter, Arial, sans-serif;
+  font-weight: 700;
+  font-size: 1.2rem;
+  padding: 10px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+.boto-primari:hover { background-color: #0f5fc0; }</pre>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>

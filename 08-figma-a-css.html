@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De Figma a CSS · Apple at Noon</title>
+  <link rel="icon" href="images/favicon.png">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <nav class="navegacio" aria-label="Navegació de la presentació">
+    <span class="marca">Apple at Noon · 8 / 11</span>
+    <div class="botons">
+      <a href="07-html.html">← Anterior</a>
+      <a href="09-css-fragmento.html">Següent →</a>
+    </div>
+  </nav>
+  <main class="card ">
+    <h1>De Figma a CSS</h1>
+    <div class="contingut">
+      <div class="text">
+        <ul class="punts">
+          <li><strong>Tipografia:</strong> Inter (sans-serif) per a interfície i text, i una serif per als titulars</li>
+          <li><strong>Paleta:</strong> blau primari, fons crema i beix, text fosc i blau nit al peu</li>
+        </ul>
+        <div class="paleta">
+          <div class="color" style="background-color:#1478ef; color:#ffffff;">#1478ef<br>Blau</div>
+          <div class="color" style="background-color:#fffdf8;">#fffdf8<br>Fons</div>
+          <div class="color" style="background-color:#f3ecdc;">#f3ecdc<br>Beix</div>
+          <div class="color" style="background-color:#17202d; color:#ffffff;">#17202d<br>Text</div>
+          <div class="color" style="background-color:#202d40; color:#ffffff;">#202d40<br>Peu</div>
+        </div>
+      </div>
+      <figure class="visual">
+        <pre>:root {
+  --blau: #1478ef;
+  --fons: #fffdf8;
+  --beix: #f3ecdc;
+  --text: #17202d;
+  --peu:  #202d40;
+}
+body {
+  font-family: Inter, Arial, sans-serif;
+  background-color: var(--fons);
+  color: var(--text);
+}
+h1, h2 { font-family: Georgia, serif; }</pre>
+        <figcaption>Variables CSS amb els valors de Figma</figcaption>
+      </figure>
+    </div>
+  </main>
+</body>
+</html>
